@@ -1,5 +1,3 @@
-# ALALI - Automated Loading assuming Atomic Level Interactions
-
 ALALI is an object-oriented solution to mapping a molecule to a quantum computer. It maps atoms to qubits and bonds to CX gates. All you need is a SMILES representation of your molecule, and a few lines of code!
 
 The documentation being generated with Sphinx Autodoc right now, thank you for your patience!
