@@ -23,6 +23,11 @@ help(ALALI.molecule)
 By default, hydrogens will be added to the molecule, a 3D conformation will be generated, and the class will automatically generate 
 everything that we need to continue, including a pytket circuit, networkx graph, and RDKit molecule. These can be accessed as molecule attributes, as seen below.
 
+All three representations rely on an atom index number. Each atom is indexed with an integer. 
+* See [RDKit documentation](https://www.rdkit.org/docs/index.html) for working with RDKit molecules. 
+* See [networkx documentation](https://networkx.github.io/documentation/stable/) for working with the networkx graph (Nodes are labelled with the atom index, and have the attribute 'symbol' to store the element type. Edges have the attribute 'type' to store the number of bonds)
+* See [pytket documentation](https://cqcl.github.io/pytket/build/html/index.html) for working with the Pytket circuit objects (Pytket.circuit.Circuit)
+
 ```
 pytket_circuit = proline.circuit
 networkx_graph = proline.graph
