@@ -1,5 +1,3 @@
-# Example: Proline
-
 Now, let's go over a real example: the amino acid Proline!
 
 ALALI can be easily imported with:  
