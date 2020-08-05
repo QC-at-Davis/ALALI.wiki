@@ -67,4 +67,4 @@ print(ibm_circuit) #Print the circuit
 
 ```
 
-That's it! For more documentation, please use the help() function. More documentation is on the way. Of course, you now have access to RDKit/Networkx/Pytket molecule representations now, so you can do whatever you want with those (see their respective documentations to see everything that is possible).
+That's it! For more documentation, please use the help() function. More documentation is on the way. Of course, you now have access to RDKit/Networkx/Pytket molecule representations, so you can do whatever you want with those.
